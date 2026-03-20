@@ -67,8 +67,8 @@ APPROVED = environ.get("APPROVED_WELCOME", "on").lower()
 # ============================
 # MongoDB Configuration
 # ============================
-DATABASE_URI = environ.get('DATABASE_URI', "mongodb+srv://kojar29650:h8jvNvpyteVB8AzM@cluster0.uywzxza.mongodb.net/?retryWrites=true&w=majority&appName=Cluster")
-DATABASE_URI2 = environ.get('DATABASE_URI2', "mongodb+srv://kojar29650:h8jvNvpyteVB8AzM@cluster0.uywzxza.mongodb.net/?retryWrites=true&w=majority&appName=search")
+DATABASE_URI = environ.get('DATABASE_URI', "mongodb+srv://kojar29650:h8jvNvpyteVB8AzM@cluster0.uywzxza.mongodb.net/?retryWrites=true&w=majority&appName=himovie")
+DATABASE_URI2 = environ.get('DATABASE_URI2', "mongodb+srv://kojar29650:h8jvNvpyteVB8AzM@cluster0.uywzxza.mongodb.net/?retryWrites=true&w=majority&appName=movie0")
 DATABASE_NAME = environ.get('DATABASE_NAME', "Diablo")
 COLLECTION_NAME = environ.get('COLLECTION_NAME', 'search_7X_robot')
 
